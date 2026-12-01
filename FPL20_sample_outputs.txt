@@ -1,0 +1,46 @@
+FPL20: Pandas Filtering and Sorting
+====================================
+
+Sample 1 - Eligible students
+Input:
+4
+Asha 80 90
+Ravi 55 80
+Meera 90 85
+Karan 70 75
+
+Output:
+Eligible Students:
+Meera 90 85
+Asha 80 90
+Karan 70 75
+Total Eligible: 3
+
+
+Sample 2 - No eligible students
+Input:
+3
+A 50 90
+B 80 70
+C 45 60
+
+Output:
+No Eligible Students
+Total Eligible: 0
+
+
+Sample 3 - Tied marks (names sorted alphabetically)
+Input:
+4
+Ravi 85 80
+Asha 85 90
+Meera 75 75
+Karan 85 75
+
+Output:
+Eligible Students:
+Asha 85 90
+Karan 85 75
+Ravi 85 80
+Meera 75 75
+Total Eligible: 4
