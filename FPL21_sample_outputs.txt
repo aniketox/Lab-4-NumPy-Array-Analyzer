@@ -45,7 +45,7 @@ B NA
 A 16
 
 Output:
-Missing Values Filled: 2
+Missing Values Filled: 3
 Category Averages:
 A: 12.00
 B: 12.00
